@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>التخطيط للموقع الإلكتروني</title>
+<style>
+  body{font-family:Arial; margin:0; background:#eef2f7; color:#222; line-height:1.9}
+  header{background:#0f3a5f; color:white; text-align:center; padding:30px 15px}
+  header h1{margin:0; font-size:28px}
+  header p{margin:5px 0}
+  .container{max-width:800px; margin:20px auto; padding:0 15px}
+  .card{background:white; padding:20px; border-radius:12px; margin-bottom:15px; box-shadow:0 2px 8px rgba(0,0,0,0.08)}
+  h2{color:#0f3a5f; border-bottom:2px solid #0f3a5f; padding-bottom:5px}
+  table{width:100%; border-collapse:collapse; margin-top:10px}
+  th{background:#0f3a5f; color:white; padding:10px}
+  td{border:1px solid #ccc; padding:10px; text-align:center}
+  button{background:#ff9800; border:none; padding:12px 20px; border-radius:20px; font-size:16px; cursor:pointer; display:block; margin:20px auto}
+  img{width:100%; border-radius:12px}
+  footer{text-align:center; padding:20px; color:#555}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>التخطيط للموقع الإلكتروني</h1>
+  <p>إعداد الطالبة: Amara Abdelaty Abdellatif</p>
+  <p>الرقم الجامعي: 2501575</p>
+  <p>مقرر تطبيقات الإنترنت والمنصات الإلكترونية - Task 2</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>أولاً: المقدمة</h2>
+<p>أصبح الإنترنت جزءاً أساسياً من حياتنا اليومية، وأصبحت المواقع الإلكترونية وسيلة مهمة للتواصل ونشر المعلومات وتقديم الخدمات المختلفة.</p>
+<p>ويعتبر التخطيط للموقع الإلكتروني من أهم المراحل التي تسبق عملية البرمجة والتصميم، حيث يساعد على تحديد شكل الموقع وتنظيم صفحاته وتسهيل استخدامه من قبل الزوار.</p>
+</div>
+
+<div class="card">
+<h2>1- ما هو التخطيط للموقع؟</h2>
+<p>التخطيط للموقع الإلكتروني هو عملية تنظيم وتحديد أهداف الموقع ومحتواه وصفحاته وطريقة انتقال المستخدم بين أجزائه قبل البدء في كتابة الأكواد البرمجية.</p>
+</div>
+
+<div class="card">
+<h2>2- لماذا نرسم شكل الموقع قبل البرمجة؟</h2>
+<p>يساعد رسم الشكل المبدئي للموقع على تصور التصميم النهائي وتحديد أماكن الصور والعناوين والقوائم والأزرار، كما يساعد على اكتشاف الأخطاء مبكراً وتوفير الوقت والجهد.</p>
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800" alt="برمجة">
+</div>
+
+<div class="card">
+<h2>3- أهمية تنظيم صفحات الموقع</h2>
+<p>تنظيم صفحات الموقع يجعل الوصول إلى المعلومات سهلاً وسريعاً، ويساعد الزائر على التنقل بين الصفحات دون الشعور بالتشتت، كما يجعل الموقع أكثر وضوحاً واحترافية.</p>
+</div>
+
+<div class="card">
+<h2>4- خطوات التخطيط للموقع الإلكتروني</h2>
+<ul>
+<li>تحديد الهدف الأساسي من إنشاء الموقع.</li>
+<li>تحديد الفئة المستهدفة من المستخدمين.</li>
+<li>تحديد الصفحات الرئيسية والفرعية.</li>
+<li>رسم مخطط مبدئي لشكل الموقع.</li>
+<li>تنظيم المحتوى والصور والروابط.</li>
+<li>مراجعة التصميم قبل البدء في البرمجة.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>5- مقارنة بين التخطيط وعدم التخطيط</h2>
+<table>
+<tr><th>وجه المقارنة</th><th>مع التخطيط</th><th>بدون تخطيط</th></tr>
+<tr><td>تنظيم الصفحات</td><td>منظم وواضح</td><td>قد يكون عشوائياً</td></tr>
+<tr><td>توفير الوقت</td><td>يوفر الوقت والجهد</td><td>يؤدي إلى إهدار الوقت</td></tr>
+<tr><td>سهولة الاستخدام</td><td>سهل للمستخدم</td><td>قد يكون صعباً</td></tr>
+<tr><td>اكتشاف الأخطاء</td><td>يساعد على اكتشافها مبكراً</td><td>قد تظهر أثناء التنفيذ</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>6- دور التخطيط في نجاح الموقع</h2>
+<p>يساهم التخطيط الجيد في نجاح الموقع الإلكتروني لأنه يجعل التصميم أكثر تناسقاً، ويساعد على تحسين تجربة المستخدم، ويضمن تقديم المعلومات بطريقة سهلة ومنظمة، مما يزيد من ثقة الزوار بالموقع.</p>
+</div>
+
+<div class="card">
+<h2>ثالثاً: الخاتمة</h2>
+<p>في النهاية، يمكن القول إن التخطيط للموقع الإلكتروني ليس خطوة اختيارية، بل هو أساس مهم لنجاح أي موقع. فكلما كان التخطيط جيداً وتنظيم الصفحات واضحاً، أصبحت عملية البرمجة أسهل وأصبح الموقع أكثر جودة وفاعلية وسهولة في الاستخدام.</p>
+</div>
+
+<div class="card">
+<h2>رابعاً: المراجع والمصادر</h2>
+<ul>
+<li>MDN Web Docs - تعلم تطوير الويب</li>
+<li>W3Schools - HTML Tutorial</li>
+<li>World Wide Web Consortium (W3C)</li>
+</ul>
+<p>تم إعداد هذا المشروع باستخدام لغة HTML</p>
+<p>Student ID: 2501575</p>
+</div>
+
+<button onclick="changeBg()">تغيير الخلفية</button>
+
+</div>
+
+<footer>Amara Abdelaty Abdellatif - 2501575</footer>
+
+<script>
+let colors = ["#eef2f7","#ffe8cc","#e0f7e9","#f3e5f5","#e3f2fd"];
+let i = 0;
+function changeBg(){
+  i = (i+1) % colors.length;
+  document.body.style.background = colors[i];
+}
+</script>
+
+</body>
+</html>
